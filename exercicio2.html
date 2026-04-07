@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rockseat - React.js - Fundamentos</title>
+  </head>
+  <body>
+    <div id="root"></div>
+
+    <script src="https://unpkg.com/@tailwindcss/browser@4"></script>
+    <script src="https://unpkg.com/react@18/umd/react.development.js"></script>
+    <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+
+    <script type="text/babel">
+      function Texto() {
+        return (
+          <div>
+            <h1>
+              Lorem ipsum dolor sit amet consectetur adipisicing elit.
+              Doloremque, cupiditate, aliquid delectus ipsam sint ratione non
+              repellendus dolore quo id vitae consequuntur reprehenderit dolorem
+              a. Consequuntur, officia corporis! Reprehenderit, repellat.
+            </h1>
+          </div>
+        );
+      }
+
+      function Lista() {
+        return (
+          <main>
+            <h1>Que loucura, porquê a lista ordenada não está indo?</h1>
+            <ol>
+              <li>Número 1</li>
+              <li>Número 2</li>
+            </ol>
+            <ul>
+              <li>Número 1</li>
+              <li>Número 2</li>
+              <ul>Número 3</ul>
+              <ol>Número 4</ol>
+            </ul>
+          </main>
+        );
+      }
+
+      function Botao() {
+        return (
+          <button className="px-3 py-2 bg-purple-500 rounded text-white">
+            Botão
+          </button>
+        );
+      }
+
+      function App() {
+        return (
+          <main>
+            <Botao />
+            <Texto />
+            <Lista />
+            <Botao />
+            <Texto />
+            <Lista />
+          </main>
+        );
+      }
+
+      const root = ReactDOM.createRoot(document.getElementById("root"));
+      root.render(<App />);
+    </script>
+  </body>
+</html>
